@@ -1,0 +1,3 @@
+Coffee,3.50
+Lunch,12.75
+Bus ticket,2.25
