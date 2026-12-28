@@ -1,0 +1,723 @@
+match_id,date,season,venue,innings,batting_team,bowling_team,over,ball,batter,bowler,batsman_runs,extras,total_runs,dismissal_kind,is_wicket,balls_faced
+1,2024-03-24,2024,Eden Gardens,1,RR,MI,1,1,Yashasvi Jaiswal,Rohit Sharma,2,0,2,,False,1
+1,2024-03-24,2024,Eden Gardens,1,RR,MI,1,2,Riyan Parag,Rohit Sharma,4,0,4,,False,1
+1,2024-03-24,2024,Eden Gardens,1,RR,MI,1,3,Sanju Samson,Suryakumar Yadav,0,0,0,,False,1
+1,2024-03-24,2024,Eden Gardens,1,RR,MI,1,4,Riyan Parag,Rohit Sharma,2,0,2,,False,1
+1,2024-03-24,2024,Eden Gardens,1,RR,MI,1,5,Yashasvi Jaiswal,Tilak Varma,6,0,6,,False,1
+1,2024-03-24,2024,Eden Gardens,1,RR,MI,1,6,Jos Buttler,Rohit Sharma,0,0,0,,False,1
+1,2024-03-24,2024,Eden Gardens,1,RR,MI,2,1,Sanju Samson,Rohit Sharma,2,0,2,,False,1
+1,2024-03-24,2024,Eden Gardens,1,RR,MI,2,2,Yashasvi Jaiswal,Tilak Varma,2,0,2,,False,1
+1,2024-03-24,2024,Eden Gardens,1,RR,MI,2,3,Jos Buttler,Suryakumar Yadav,2,0,2,,False,1
+1,2024-03-24,2024,Eden Gardens,1,RR,MI,2,4,Yashasvi Jaiswal,Tilak Varma,0,0,0,,False,1
+1,2024-03-24,2024,Eden Gardens,1,RR,MI,2,5,Riyan Parag,Suryakumar Yadav,1,4,5,,False,1
+1,2024-03-24,2024,Eden Gardens,1,RR,MI,2,6,Sanju Samson,Rohit Sharma,4,0,4,,False,1
+1,2024-03-24,2024,Eden Gardens,2,MI,RR,1,1,Ishan Kishan,Yashasvi Jaiswal,4,0,4,,False,1
+1,2024-03-24,2024,Eden Gardens,2,MI,RR,1,2,Tilak Varma,Sanju Samson,2,0,2,,False,1
+1,2024-03-24,2024,Eden Gardens,2,MI,RR,1,3,Rohit Sharma,Sanju Samson,4,1,5,,False,1
+1,2024-03-24,2024,Eden Gardens,2,MI,RR,1,4,Tilak Varma,Yashasvi Jaiswal,4,0,4,,False,1
+1,2024-03-24,2024,Eden Gardens,2,MI,RR,1,5,Tilak Varma,Yashasvi Jaiswal,3,1,4,,False,1
+1,2024-03-24,2024,,2,MI,RR,1,6,Ishan Kishan,Jos Buttler,0,0,0,,False,1
+1,2024-03-24,2024,Eden Gardens,2,MI,RR,2,1,Tilak Varma,Sanju Samson,4,0,4,,False,1
+1,2024-03-24,2024,Eden Gardens,2,MI,RR,2,2,Suryakumar Yadav,Riyan Parag,0,0,0,,False,1
+1,2024-03-24,2024,Eden Gardens,2,MI,RR,2,3,Ishan Kishan,Riyan Parag,4,0,4,,False,1
+1,2024-03-24,2024,Eden Gardens,2,MI,RR,2,4,Suryakumar Yadav,Jos Buttler,6,0,6,,False,1
+1,2024-03-24,2024,Eden Gardens,2,MI,RR,2,5,Ishan Kishan,Sanju Samson,0,0,0,,False,1
+1,2024-03-24,2024,Eden Gardens,2,MI,RR,2,6,Ishan Kishan,Jos Buttler,0,0,0,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,1,RCB,KKR,1,1,Dinesh Karthik,Shreyas Iyer,1,0,1,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,1,RCB,KKR,1,2,Virat Kohli,Andre Russell,0,4,4,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,1,RCB,KKR,1,3,Virat Kohli,Andre Russell,2,0,2,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,1,RCB,KKR,1,4,Dinesh Karthik,Rinku Singh,2,0,2,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,1,RCB,KKR,1,5,Dinesh Karthik,Shreyas Iyer,2,2,4,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,1,RCB,KKR,1,6,Dinesh Karthik,Sunil Narine,0,0,0,bowled,True,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,1,RCB,KKR,2,1,Rajat Patidar,Sunil Narine,1,0,1,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,1,RCB,KKR,2,2,Rajat Patidar,Rinku Singh,4,0,4,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,1,RCB,KKR,2,3,Rajat Patidar,Shreyas Iyer,2,1,3,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,1,RCB,KKR,2,4,Faf du Plessis,Andre Russell,2,0,2,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,1,RCB,KKR,2,5,Rajat Patidar,Rinku Singh,4,0,4,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,1,RCB,KKR,2,6,Faf du Plessis,Rinku Singh,2,0,2,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,2,KKR,RCB,1,1,Sunil Narine,Rajat Patidar,4,0,4,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,2,KKR,RCB,1,2,Sunil Narine,Rajat Patidar,4,4,8,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,2,KKR,RCB,1,3,Andre Russell,Rajat Patidar,0,0,0,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,2,KKR,RCB,1,4,Andre Russell,Faf du Plessis,0,0,0,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,2,KKR,RCB,1,5,Shreyas Iyer,Dinesh Karthik,1,4,5,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,2,KKR,RCB,1,6,Shreyas Iyer,Dinesh Karthik,4,0,4,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,2,KKR,RCB,2,1,Rinku Singh,Dinesh Karthik,4,0,4,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,2,KKR,RCB,2,2,Sunil Narine,Dinesh Karthik,4,0,4,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,2,KKR,RCB,2,3,Rinku Singh,Faf du Plessis,1,1,2,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,2,KKR,RCB,2,4,Rinku Singh,,0,0,0,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,2,KKR,RCB,2,5,Rinku Singh,Virat Kohli,2,0,2,,False,1
+2,2024-03-26,2024,Sawai Mansingh Stadium,2,KKR,RCB,2,6,Rinku Singh,Dinesh Karthik,0,2,2,,False,1
+3,2024-03-28,2024,Wankhede Stadium,1,KKR,DC,1,1,Andre Russell,Axar Patel,0,0,0,,False,1
+3,2024-03-28,2024,Wankhede Stadium,1,KKR,DC,1,2,Andre Russell,Prithvi Shaw,1,0,1,,False,1
+3,2024-03-28,2024,Wankhede Stadium,1,KKR,DC,1,3,Rinku Singh,David Warner,2,0,2,,False,1
+3,2024-03-28,2024,Wankhede Stadium,1,KKR,DC,1,4,Rinku Singh,Rishabh Pant,1,0,1,,False,1
+3,2024-03-28,2024,Wankhede Stadium,1,KKR,DC,1,5,Shreyas Iyer,Rishabh Pant,4,0,4,,False,1
+3,2024-03-28,2024,Wankhede Stadium,1,KKR,DC,1,6,Shreyas Iyer,Rishabh Pant,1,0,1,,False,1
+3,2024-03-28,2024,Wankhede Stadium,1,KKR,DC,2,1,Sunil Narine,Rishabh Pant,0,0,0,,False,1
+3,2024-03-28,2024,Wankhede Stadium,1,KKR,DC,2,2,Rinku Singh,Axar Patel,4,1,5,,False,1
+3,2024-03-28,2024,Wankhede Stadium,1,KKR,DC,2,3,Rinku Singh,Axar Patel,1,0,1,,False,1
+3,2024-03-28,2024,Wankhede Stadium,1,KKR,DC,2,4,Sunil Narine,David Warner,6,1,7,,False,1
+3,2024-03-28,2024,Wankhede Stadium,1,KKR,DC,2,5,Rinku Singh,Prithvi Shaw,1,0,1,,False,1
+3,2024-03-28,2024,Wankhede Stadium,1,KKR,DC,2,6,Rinku Singh,Axar Patel,0,0,0,,False,1
+3,2024-03-28,2024,Wankhede Stadium,2,DC,KKR,1,1,David Warner,Shreyas Iyer,0,1,1,bowled,True,1
+3,2024-03-28,2024,Wankhede Stadium,2,DC,KKR,1,2,David Warner,Rinku Singh,1,0,1,run out,True,1
+3,2024-03-28,2024,Wankhede Stadium,2,DC,KKR,1,3,Prithvi Shaw,Rinku Singh,3,4,7,,False,1
+3,2024-03-28,2024,Wankhede Stadium,2,DC,KKR,1,4,Axar Patel,Sunil Narine,1,0,1,,False,1
+3,2024-03-28,2024,Wankhede Stadium,2,DC,KKR,1,5,Axar Patel,Shreyas Iyer,1,0,1,,False,1
+3,2024-03-28,2024,Wankhede Stadium,2,DC,KKR,1,6,Rishabh Pant,Shreyas Iyer,0,1,1,,False,1
+3,2024-03-28,2024,Wankhede Stadium,2,DC,KKR,2,1,Axar Patel,Rinku Singh,0,0,0,,False,1
+3,2024-03-28,2024,Wankhede Stadium,2,DC,KKR,2,2,Axar Patel,Sunil Narine,4,0,4,,False,1
+3,2024-03-28,2024,Wankhede Stadium,2,DC,KKR,2,3,Axar Patel,Shreyas Iyer,0,1,1,,False,1
+3,2024-03-28,2024,Wankhede Stadium,2,DC,KKR,2,4,Rishabh Pant,Andre Russell,0,0,0,,False,1
+3,2024-03-28,2024,Wankhede Stadium,2,DC,KKR,2,5,Rishabh Pant,Rinku Singh,6,0,6,,False,1
+3,2024-03-28,2024,Wankhede Stadium,2,DC,KKR,2,6,Axar Patel,Sunil Narine,0,1,1,,False,1
+4,2024-03-30,2024,Wankhede Stadium,1,SRH,PBKS,1,1,Abhishek Sharma,Jitesh Sharma,0,0,0,caught,True,1
+4,2024-03-30,2024,Wankhede Stadium,1,SRH,PBKS,1,2,Heinrich Klaasen,Liam Livingstone,0,0,0,,False,1
+4,2024-03-30,2024,Wankhede Stadium,1,SRH,PBKS,1,3,Heinrich Klaasen,Shikhar Dhawan,1,0,1,,False,1
+4,2024-03-30,2024,Wankhede Stadium,1,SRH,PBKS,1,4,Abhishek Sharma,Arshdeep Singh,6,0,6,,False,1
+4,2024-03-30,2024,Wankhede Stadium,1,SRH,PBKS,1,5,Pat Cummins,Arshdeep Singh,0,0,0,,False,1
+4,2024-03-30,2024,Wankhede Stadium,1,SRH,PBKS,1,6,Heinrich Klaasen,Liam Livingstone,1,1,2,bowled,True,1
+4,2024-03-30,2024,Wankhede Stadium,1,SRH,PBKS,2,1,Abhishek Sharma,Arshdeep Singh,6,0,6,,False,1
+4,2024-03-30,2024,Wankhede Stadium,1,SRH,PBKS,2,2,Travis Head,Shikhar Dhawan,6,4,10,,False,1
+4,2024-03-30,2024,Wankhede Stadium,1,SRH,PBKS,2,3,Travis Head,Shikhar Dhawan,2,1,3,,False,1
+4,2024-03-30,2024,Wankhede Stadium,1,SRH,PBKS,2,4,Heinrich Klaasen,Liam Livingstone,2,0,2,,False,1
+4,2024-03-30,2024,Wankhede Stadium,1,SRH,PBKS,2,5,Heinrich Klaasen,Arshdeep Singh,2,0,2,,False,1
+4,2024-03-30,2024,Wankhede Stadium,1,SRH,PBKS,2,6,Heinrich Klaasen,Liam Livingstone,0,0,0,,False,1
+4,2024-03-30,2024,Wankhede Stadium,2,PBKS,SRH,1,1,Liam Livingstone,Travis Head,0,1,1,,False,1
+4,2024-03-30,2024,Wankhede Stadium,2,PBKS,SRH,1,2,Liam Livingstone,Abhishek Sharma,1,0,1,,False,1
+4,2024-03-30,2024,Wankhede Stadium,2,PBKS,SRH,1,3,Shikhar Dhawan,Abhishek Sharma,1,0,1,,False,1
+4,2024-03-30,2024,Wankhede Stadium,2,PBKS,SRH,1,4,Jitesh Sharma,Abhishek Sharma,1,0,1,,False,1
+4,2024-03-30,2024,,2,PBKS,SRH,1,5,Liam Livingstone,Pat Cummins,0,2,2,,False,1
+4,2024-03-30,2024,Wankhede Stadium,2,PBKS,SRH,1,6,Jitesh Sharma,Abhishek Sharma,4,0,4,,False,1
+4,2024-03-30,2024,Wankhede Stadium,2,PBKS,SRH,2,1,Arshdeep Singh,Abhishek Sharma,0,0,0,,False,1
+4,2024-03-30,2024,Wankhede Stadium,2,PBKS,SRH,2,2,Shikhar Dhawan,Abhishek Sharma,4,0,4,,False,1
+4,2024-03-30,2024,Wankhede Stadium,2,PBKS,SRH,2,3,Shikhar Dhawan,Pat Cummins,0,0,0,,False,1
+4,2024-03-30,2024,Wankhede Stadium,2,PBKS,SRH,2,4,Liam Livingstone,Pat Cummins,4,0,4,,False,1
+4,2024-03-30,2024,Wankhede Stadium,2,PBKS,SRH,2,5,Shikhar Dhawan,Travis Head,0,0,0,,False,1
+4,2024-03-30,2024,Wankhede Stadium,2,PBKS,SRH,2,6,Jitesh Sharma,Abhishek Sharma,4,0,4,,False,1
+5,2024-04-01,2024,Eden Gardens,1,KKR,MI,1,1,Andre Russell,Rohit Sharma,1,0,1,,False,1
+5,2024-04-01,2024,Eden Gardens,1,KKR,MI,1,2,Rinku Singh,Ishan Kishan,2,0,2,,False,1
+5,2024-04-01,2024,Eden Gardens,1,KKR,MI,1,3,Rinku Singh,Rohit Sharma,0,0,0,,False,1
+5,2024-04-01,2024,Eden Gardens,1,KKR,MI,1,4,Shreyas Iyer,Suryakumar Yadav,1,0,1,bowled,True,1
+5,2024-04-01,2024,Eden Gardens,1,KKR,MI,1,5,Sunil Narine,Tilak Varma,2,0,2,,False,1
+5,2024-04-01,2024,Eden Gardens,1,KKR,MI,1,6,Rinku Singh,Ishan Kishan,1,0,1,,False,1
+5,2024-04-01,2024,Eden Gardens,1,KKR,MI,2,1,Sunil Narine,Rohit Sharma,6,1,7,,False,1
+5,2024-04-01,2024,Eden Gardens,1,KKR,MI,2,2,Andre Russell,Tilak Varma,4,2,6,,False,1
+5,2024-04-01,2024,Eden Gardens,1,KKR,MI,2,3,Shreyas Iyer,Suryakumar Yadav,0,1,1,,False,1
+5,2024-04-01,2024,Eden Gardens,1,KKR,MI,2,4,Andre Russell,Rohit Sharma,4,0,4,,False,1
+5,2024-04-01,2024,Eden Gardens,1,KKR,MI,2,5,Sunil Narine,Tilak Varma,3,0,3,,False,1
+5,2024-04-01,2024,Eden Gardens,1,KKR,MI,2,6,Sunil Narine,Tilak Varma,0,0,0,,False,1
+5,2024-04-01,2024,Eden Gardens,2,MI,KKR,1,1,Ishan Kishan,Shreyas Iyer,1,0,1,,False,1
+5,2024-04-01,2024,Eden Gardens,2,MI,KKR,1,2,Tilak Varma,Shreyas Iyer,4,0,4,,False,1
+5,2024-04-01,2024,Eden Gardens,2,MI,KKR,1,3,Ishan Kishan,Andre Russell,6,0,6,,False,1
+5,2024-04-01,2024,Eden Gardens,2,MI,KKR,1,4,Rohit Sharma,Andre Russell,1,0,1,lbw,True,1
+5,2024-04-01,2024,Eden Gardens,2,MI,KKR,1,5,Ishan Kishan,Shreyas Iyer,6,0,6,,False,1
+5,2024-04-01,2024,Eden Gardens,2,MI,KKR,1,6,Suryakumar Yadav,Rinku Singh,0,0,0,,False,1
+5,2024-04-01,2024,Eden Gardens,2,MI,KKR,2,1,Ishan Kishan,Sunil Narine,6,0,6,,False,1
+5,2024-04-01,2024,Eden Gardens,2,MI,KKR,2,2,Suryakumar Yadav,Shreyas Iyer,4,0,4,,False,1
+5,2024-04-01,2024,Eden Gardens,2,MI,KKR,2,3,Suryakumar Yadav,Andre Russell,0,0,0,,False,1
+5,2024-04-01,2024,Eden Gardens,2,MI,KKR,2,4,Suryakumar Yadav,Sunil Narine,1,1,2,,False,1
+5,2024-04-01,2024,Eden Gardens,2,MI,KKR,2,5,Ishan Kishan,Sunil Narine,1,0,1,,False,1
+5,2024-04-01,2024,Eden Gardens,2,MI,KKR,2,6,Tilak Varma,Shreyas Iyer,2,0,2,,False,1
+6,2024-04-03,2024,Wankhede Stadium,1,CSK,RR,1,1,MS Dhoni,Riyan Parag,0,0,0,,False,1
+6,2024-04-03,2024,Wankhede Stadium,1,CSK,RR,1,2,MS Dhoni,Jos Buttler,4,4,8,,False,1
+6,2024-04-03,2024,Wankhede Stadium,1,CSK,RR,1,3,Shivam Dube,Jos Buttler,0,0,0,,False,1
+6,2024-04-03,2024,Wankhede Stadium,1,CSK,RR,1,4,Ruturaj Gaikwad,Riyan Parag,1,0,1,,False,1
+6,2024-04-03,2024,Wankhede Stadium,1,CSK,RR,1,5,Shivam Dube,Yashasvi Jaiswal,1,0,1,,False,1
+6,2024-04-03,2024,Wankhede Stadium,1,CSK,RR,1,6,Shivam Dube,Jos Buttler,4,0,4,,False,1
+6,2024-04-03,2024,Wankhede Stadium,1,CSK,RR,2,1,MS Dhoni,Sanju Samson,2,0,2,,False,1
+6,2024-04-03,2024,Wankhede Stadium,1,CSK,RR,2,2,Ravindra Jadeja,Riyan Parag,0,0,0,,False,1
+6,2024-04-03,2024,Wankhede Stadium,1,CSK,RR,2,3,Ruturaj Gaikwad,Jos Buttler,6,0,6,,False,1
+6,2024-04-03,2024,Wankhede Stadium,1,CSK,RR,2,4,Ravindra Jadeja,Riyan Parag,0,0,0,,False,1
+6,2024-04-03,2024,Wankhede Stadium,1,CSK,RR,2,5,Ravindra Jadeja,Riyan Parag,0,0,0,caught,True,1
+6,2024-04-03,2024,Wankhede Stadium,1,CSK,RR,2,6,Ruturaj Gaikwad,Riyan Parag,0,0,0,,False,1
+6,2024-04-03,2024,Wankhede Stadium,2,RR,CSK,1,1,Jos Buttler,MS Dhoni,0,0,0,,False,1
+6,2024-04-03,2024,Wankhede Stadium,2,RR,CSK,1,2,Jos Buttler,Shivam Dube,1,0,1,,False,1
+6,2024-04-03,2024,Wankhede Stadium,2,RR,CSK,1,3,Sanju Samson,Ruturaj Gaikwad,1,0,1,,False,1
+6,2024-04-03,2024,Wankhede Stadium,2,RR,CSK,1,4,Yashasvi Jaiswal,MS Dhoni,1,1,2,,False,1
+6,2024-04-03,2024,Wankhede Stadium,2,RR,CSK,1,5,Riyan Parag,Shivam Dube,4,0,4,,False,1
+6,2024-04-03,2024,Wankhede Stadium,2,RR,CSK,1,6,Riyan Parag,MS Dhoni,6,0,6,,False,1
+6,2024-04-03,2024,Wankhede Stadium,2,RR,CSK,2,1,Yashasvi Jaiswal,Ruturaj Gaikwad,1,0,1,,False,1
+6,2024-04-03,2024,Wankhede Stadium,2,RR,CSK,2,2,Riyan Parag,Ruturaj Gaikwad,0,0,0,,False,1
+6,2024-04-03,2024,Wankhede Stadium,2,RR,CSK,2,3,Jos Buttler,Ravindra Jadeja,0,0,0,caught,True,1
+6,2024-04-03,2024,Wankhede Stadium,2,RR,CSK,2,4,Riyan Parag,MS Dhoni,0,0,0,,False,1
+6,2024-04-03,2024,Wankhede Stadium,2,RR,CSK,2,5,Sanju Samson,MS Dhoni,0,0,0,,False,1
+6,2024-04-03,2024,Wankhede Stadium,2,RR,CSK,2,6,Jos Buttler,MS Dhoni,1,0,1,,False,1
+7,2024-04-05,2024,Chepauk,1,PBKS,MI,1,1,Arshdeep Singh,Suryakumar Yadav,4,0,4,caught,True,1
+7,2024-04-05,2024,Chepauk,1,PBKS,MI,1,2,Shikhar Dhawan,Suryakumar Yadav,4,0,4,,False,1
+7,2024-04-05,2024,Chepauk,1,PBKS,MI,1,3,Liam Livingstone,Tilak Varma,6,0,6,,False,1
+7,2024-04-05,2024,Chepauk,1,PBKS,MI,1,4,Jitesh Sharma,Rohit Sharma,0,0,0,,False,1
+7,2024-04-05,2024,Chepauk,1,PBKS,MI,1,5,Liam Livingstone,Tilak Varma,6,1,7,,False,1
+7,2024-04-05,2024,Chepauk,1,PBKS,MI,1,6,Jitesh Sharma,Ishan Kishan,0,0,0,,False,1
+7,2024-04-05,2024,Chepauk,1,PBKS,MI,2,1,Shikhar Dhawan,Ishan Kishan,1,0,1,,False,1
+7,2024-04-05,2024,Chepauk,1,PBKS,MI,2,2,Liam Livingstone,Tilak Varma,1,1,2,,False,1
+7,2024-04-05,2024,Chepauk,1,PBKS,MI,2,3,Arshdeep Singh,Rohit Sharma,1,0,1,,False,1
+7,2024-04-05,2024,Chepauk,1,PBKS,MI,2,4,Arshdeep Singh,Suryakumar Yadav,0,0,0,,False,1
+7,2024-04-05,2024,Chepauk,1,PBKS,MI,2,5,Arshdeep Singh,Suryakumar Yadav,1,0,1,,False,1
+7,2024-04-05,2024,Chepauk,1,PBKS,MI,2,6,Shikhar Dhawan,Tilak Varma,4,0,4,,False,1
+7,2024-04-05,2024,Chepauk,2,MI,PBKS,1,1,Rohit Sharma,Jitesh Sharma,0,1,1,,False,1
+7,2024-04-05,2024,Chepauk,2,MI,PBKS,1,2,Rohit Sharma,Jitesh Sharma,1,0,1,caught,True,1
+7,2024-04-05,2024,Chepauk,2,MI,PBKS,1,3,Ishan Kishan,Shikhar Dhawan,4,0,4,caught,True,1
+7,2024-04-05,2024,Chepauk,2,MI,PBKS,1,4,Rohit Sharma,Shikhar Dhawan,4,0,4,,False,1
+7,2024-04-05,2024,Chepauk,2,MI,PBKS,1,5,Tilak Varma,Arshdeep Singh,4,0,4,,False,1
+7,2024-04-05,2024,Chepauk,2,MI,PBKS,1,6,Suryakumar Yadav,Arshdeep Singh,4,1,5,,False,1
+7,2024-04-05,2024,Chepauk,2,MI,PBKS,2,1,Suryakumar Yadav,Liam Livingstone,0,0,0,,False,1
+7,2024-04-05,2024,Chepauk,2,MI,PBKS,2,2,Rohit Sharma,Liam Livingstone,1,0,1,,False,1
+7,2024-04-05,2024,Chepauk,2,MI,PBKS,2,3,Rohit Sharma,Arshdeep Singh,1,0,1,,False,1
+7,2024-04-05,2024,Chepauk,2,MI,PBKS,2,4,Rohit Sharma,Shikhar Dhawan,1,0,1,run out,True,1
+7,2024-04-05,2024,Chepauk,2,MI,PBKS,2,5,Tilak Varma,Arshdeep Singh,0,0,0,,False,1
+7,2024-04-05,2024,Chepauk,2,MI,PBKS,2,6,Suryakumar Yadav,Shikhar Dhawan,0,0,0,,False,1
+8,2024-04-07,2024,Chepauk,1,SRH,CSK,1,1,Abhishek Sharma,Ravindra Jadeja,1,0,1,,False,1
+8,2024-04-07,2024,Chepauk,1,SRH,CSK,1,2,Abhishek Sharma,Shivam Dube,0,0,0,,False,1
+8,2024-04-07,2024,Chepauk,1,SRH,CSK,1,3,Abhishek Sharma,Ruturaj Gaikwad,0,0,0,,False,1
+8,2024-04-07,2024,Chepauk,1,SRH,CSK,1,4,Pat Cummins,MS Dhoni,2,4,6,,False,1
+8,2024-04-07,2024,Chepauk,1,SRH,CSK,1,5,Heinrich Klaasen,MS Dhoni,4,1,5,,False,1
+8,2024-04-07,2024,Chepauk,1,SRH,CSK,1,6,Abhishek Sharma,Ruturaj Gaikwad,0,0,0,bowled,True,1
+8,2024-04-07,2024,Chepauk,1,SRH,CSK,2,1,Heinrich Klaasen,Ruturaj Gaikwad,1,1,2,,False,1
+8,2024-04-07,2024,Chepauk,1,SRH,CSK,2,2,Abhishek Sharma,Ruturaj Gaikwad,0,0,0,,False,1
+8,2024-04-07,2024,Chepauk,1,SRH,CSK,2,3,Heinrich Klaasen,Ruturaj Gaikwad,1,0,1,,False,1
+8,2024-04-07,2024,Chepauk,1,SRH,CSK,2,4,Travis Head,Shivam Dube,2,0,2,,False,1
+8,2024-04-07,2024,Chepauk,1,SRH,CSK,2,5,Travis Head,MS Dhoni,1,0,1,,False,1
+8,2024-04-07,2024,Chepauk,1,SRH,CSK,2,6,Pat Cummins,Ruturaj Gaikwad,0,0,0,,False,1
+8,2024-04-07,2024,Chepauk,2,CSK,SRH,1,1,Ruturaj Gaikwad,Abhishek Sharma,4,0,4,,False,1
+8,2024-04-07,2024,Chepauk,2,CSK,SRH,1,2,Shivam Dube,Pat Cummins,1,0,1,run out,True,1
+8,2024-04-07,2024,Chepauk,2,CSK,SRH,1,3,Shivam Dube,Pat Cummins,6,0,6,,False,1
+8,2024-04-07,2024,Chepauk,2,CSK,SRH,1,4,Shivam Dube,Abhishek Sharma,1,1,2,lbw,True,1
+8,2024-04-07,2024,Chepauk,2,CSK,SRH,1,5,Ravindra Jadeja,Abhishek Sharma,1,0,1,caught,True,1
+8,2024-04-07,2024,Chepauk,2,CSK,SRH,1,6,Shivam Dube,Pat Cummins,1,0,1,,False,1
+8,2024-04-07,2024,Chepauk,2,CSK,SRH,2,1,MS Dhoni,Pat Cummins,4,0,4,,False,1
+8,2024-04-07,2024,Chepauk,2,CSK,SRH,2,2,MS Dhoni,Abhishek Sharma,0,0,0,,False,1
+8,2024-04-07,2024,Chepauk,2,CSK,SRH,2,3,Ruturaj Gaikwad,Travis Head,1,0,1,,False,1
+8,2024-04-07,2024,Chepauk,2,CSK,SRH,2,4,MS Dhoni,Heinrich Klaasen,1,0,1,,False,1
+8,2024-04-07,2024,Chepauk,2,CSK,SRH,2,5,Ravindra Jadeja,Heinrich Klaasen,0,1,1,bowled,True,1
+8,2024-04-07,2024,Chepauk,2,CSK,SRH,2,6,MS Dhoni,Abhishek Sharma,0,1,1,,False,1
+9,2024-04-09,2024,Wankhede Stadium,1,DC,SRH,1,1,Prithvi Shaw,Abhishek Sharma,4,0,4,,False,1
+9,2024-04-09,2024,Wankhede Stadium,1,DC,SRH,1,2,David Warner,Travis Head,1,0,1,,False,1
+9,2024-04-09,2024,Wankhede Stadium,1,DC,SRH,1,3,Axar Patel,Travis Head,4,0,4,,False,1
+9,2024-04-09,2024,Wankhede Stadium,1,DC,SRH,1,4,Axar Patel,Pat Cummins,1,0,1,,False,1
+9,2024-04-09,2024,Wankhede Stadium,1,DC,SRH,1,5,Axar Patel,Pat Cummins,1,0,1,,False,1
+9,2024-04-09,2024,Wankhede Stadium,1,DC,SRH,1,6,Prithvi Shaw,Pat Cummins,1,0,1,,False,1
+9,2024-04-09,2024,Wankhede Stadium,1,DC,SRH,2,1,Prithvi Shaw,Abhishek Sharma,0,0,0,,False,1
+9,2024-04-09,2024,Wankhede Stadium,1,DC,SRH,2,2,Axar Patel,Pat Cummins,4,0,4,,False,1
+9,2024-04-09,2024,Wankhede Stadium,1,DC,SRH,2,3,Rishabh Pant,Travis Head,1,0,1,,False,1
+9,2024-04-09,2024,,1,DC,SRH,2,4,Rishabh Pant,Travis Head,2,0,2,,False,1
+9,2024-04-09,2024,Wankhede Stadium,1,DC,SRH,2,5,David Warner,Travis Head,4,1,5,,False,1
+9,2024-04-09,2024,Wankhede Stadium,1,DC,SRH,2,6,Rishabh Pant,Abhishek Sharma,4,4,8,,False,1
+9,2024-04-09,2024,Wankhede Stadium,2,SRH,DC,1,1,Abhishek Sharma,David Warner,0,1,1,,False,1
+9,2024-04-09,2024,Wankhede Stadium,2,SRH,DC,1,2,Abhishek Sharma,Axar Patel,0,0,0,,False,1
+9,2024-04-09,2024,Wankhede Stadium,2,SRH,DC,1,3,Abhishek Sharma,Axar Patel,4,0,4,,False,1
+9,2024-04-09,2024,Wankhede Stadium,2,SRH,DC,1,4,Heinrich Klaasen,David Warner,1,1,2,,False,1
+9,2024-04-09,2024,Wankhede Stadium,2,SRH,DC,1,5,Abhishek Sharma,Axar Patel,1,0,1,,False,1
+9,2024-04-09,2024,Wankhede Stadium,2,SRH,DC,1,6,Heinrich Klaasen,Rishabh Pant,2,1,3,,False,1
+9,2024-04-09,2024,Wankhede Stadium,2,SRH,DC,2,1,Pat Cummins,Rishabh Pant,4,0,4,,False,1
+9,2024-04-09,2024,Wankhede Stadium,2,SRH,DC,2,2,Heinrich Klaasen,Axar Patel,0,0,0,,False,1
+9,2024-04-09,2024,Wankhede Stadium,2,SRH,DC,2,3,Heinrich Klaasen,Rishabh Pant,1,0,1,,False,1
+9,2024-04-09,2024,Wankhede Stadium,2,SRH,DC,2,4,Travis Head,Axar Patel,1,0,1,,False,1
+9,2024-04-09,2024,Wankhede Stadium,2,SRH,DC,2,5,Heinrich Klaasen,Rishabh Pant,4,0,4,,False,1
+9,2024-04-09,2024,Wankhede Stadium,2,SRH,DC,2,6,Pat Cummins,Prithvi Shaw,4,0,4,,False,1
+10,2024-04-11,2024,Wankhede Stadium,1,RR,RCB,1,1,Sanju Samson,Virat Kohli,1,0,1,,False,1
+10,2024-04-11,2024,Wankhede Stadium,1,RR,RCB,1,2,Jos Buttler,Dinesh Karthik,1,0,1,,False,1
+10,2024-04-11,2024,Wankhede Stadium,1,RR,RCB,1,3,Riyan Parag,Faf du Plessis,2,0,2,,False,1
+10,2024-04-11,2024,Wankhede Stadium,1,RR,RCB,1,4,Jos Buttler,Dinesh Karthik,0,1,1,,False,1
+10,2024-04-11,2024,Wankhede Stadium,1,RR,RCB,1,5,Yashasvi Jaiswal,Dinesh Karthik,0,0,0,,False,1
+10,2024-04-11,2024,Wankhede Stadium,1,RR,RCB,1,6,Yashasvi Jaiswal,Dinesh Karthik,4,2,6,,False,1
+10,2024-04-11,2024,Wankhede Stadium,1,RR,RCB,2,1,Jos Buttler,Virat Kohli,2,0,2,,False,1
+10,2024-04-11,2024,Wankhede Stadium,1,RR,RCB,2,2,Jos Buttler,Faf du Plessis,0,0,0,,False,1
+10,2024-04-11,2024,Wankhede Stadium,1,RR,RCB,2,3,Jos Buttler,Faf du Plessis,0,0,0,,False,1
+10,2024-04-11,2024,Wankhede Stadium,1,RR,RCB,2,4,Riyan Parag,Faf du Plessis,1,0,1,,False,1
+10,2024-04-11,2024,Wankhede Stadium,1,RR,RCB,2,5,Riyan Parag,Virat Kohli,1,0,1,,False,1
+10,2024-04-11,2024,Wankhede Stadium,1,RR,RCB,2,6,Sanju Samson,Dinesh Karthik,1,0,1,,False,1
+10,2024-04-11,2024,Wankhede Stadium,2,RCB,RR,1,1,Virat Kohli,Sanju Samson,0,4,4,,False,1
+10,2024-04-11,2024,Wankhede Stadium,2,RCB,RR,1,2,Rajat Patidar,Sanju Samson,1,0,1,,False,1
+10,2024-04-11,2024,Wankhede Stadium,2,RCB,RR,1,3,Rajat Patidar,Yashasvi Jaiswal,0,0,0,,False,1
+10,2024-04-11,2024,Wankhede Stadium,2,RCB,RR,1,4,Virat Kohli,Jos Buttler,2,2,4,,False,1
+10,2024-04-11,2024,Wankhede Stadium,2,RCB,RR,1,5,Faf du Plessis,Yashasvi Jaiswal,0,0,0,,False,1
+10,2024-04-11,2024,Wankhede Stadium,2,RCB,RR,1,6,Dinesh Karthik,Riyan Parag,0,0,0,,False,1
+10,2024-04-11,2024,Wankhede Stadium,2,RCB,RR,2,1,Virat Kohli,Riyan Parag,1,0,1,,False,1
+10,2024-04-11,2024,Wankhede Stadium,2,RCB,RR,2,2,Faf du Plessis,Riyan Parag,6,0,6,,False,1
+10,2024-04-11,2024,Wankhede Stadium,2,RCB,RR,2,3,Faf du Plessis,Sanju Samson,2,0,2,,False,1
+10,2024-04-11,2024,Wankhede Stadium,2,RCB,RR,2,4,Rajat Patidar,Jos Buttler,0,0,0,caught,True,1
+10,2024-04-11,2024,Wankhede Stadium,2,RCB,RR,2,5,Virat Kohli,Sanju Samson,3,0,3,,False,1
+10,2024-04-11,2024,Wankhede Stadium,2,RCB,RR,2,6,Rajat Patidar,Jos Buttler,4,0,4,,False,1
+11,2024-04-13,2024,Eden Gardens,1,MI,DC,1,1,Rohit Sharma,Rishabh Pant,0,0,0,,False,1
+11,2024-04-13,2024,Eden Gardens,1,MI,DC,1,2,Rohit Sharma,David Warner,4,0,4,,False,1
+11,2024-04-13,2024,Eden Gardens,1,MI,DC,1,3,Ishan Kishan,Axar Patel,0,0,0,,False,1
+11,2024-04-13,2024,Eden Gardens,1,MI,DC,1,4,Ishan Kishan,Rishabh Pant,1,0,1,,False,1
+11,2024-04-13,2024,Eden Gardens,1,MI,DC,1,5,Tilak Varma,Axar Patel,3,0,3,,False,1
+11,2024-04-13,2024,Eden Gardens,1,MI,DC,1,6,Tilak Varma,Rishabh Pant,2,0,2,,False,1
+11,2024-04-13,2024,Eden Gardens,1,MI,DC,2,1,Suryakumar Yadav,Rishabh Pant,1,0,1,,False,1
+11,2024-04-13,2024,Eden Gardens,1,MI,DC,2,2,Suryakumar Yadav,Axar Patel,1,0,1,,False,1
+11,2024-04-13,2024,Eden Gardens,1,MI,DC,2,3,Tilak Varma,Rishabh Pant,4,2,6,,False,1
+11,2024-04-13,2024,Eden Gardens,1,MI,DC,2,4,Tilak Varma,Axar Patel,1,0,1,,False,1
+11,2024-04-13,2024,Eden Gardens,1,MI,DC,2,5,Suryakumar Yadav,Axar Patel,6,0,6,,False,1
+11,2024-04-13,2024,Eden Gardens,1,MI,DC,2,6,Suryakumar Yadav,Rishabh Pant,4,1,5,,False,1
+11,2024-04-13,2024,Eden Gardens,2,DC,MI,1,1,Rishabh Pant,Ishan Kishan,6,0,6,,False,1
+11,2024-04-13,2024,Eden Gardens,2,DC,MI,1,2,Rishabh Pant,Tilak Varma,1,0,1,,False,1
+11,2024-04-13,2024,Eden Gardens,2,DC,MI,1,3,Axar Patel,Tilak Varma,4,0,4,,False,1
+11,2024-04-13,2024,Eden Gardens,2,DC,MI,1,4,David Warner,Tilak Varma,4,0,4,,False,1
+11,2024-04-13,2024,Eden Gardens,2,DC,MI,1,5,Rishabh Pant,Ishan Kishan,0,0,0,,False,1
+11,2024-04-13,2024,Eden Gardens,2,DC,MI,1,6,Prithvi Shaw,Ishan Kishan,2,0,2,,False,1
+11,2024-04-13,2024,Eden Gardens,2,DC,MI,2,1,David Warner,Suryakumar Yadav,0,0,0,,False,1
+11,2024-04-13,2024,Eden Gardens,2,DC,MI,2,2,David Warner,Ishan Kishan,1,0,1,,False,1
+11,2024-04-13,2024,Eden Gardens,2,DC,MI,2,3,David Warner,Suryakumar Yadav,1,0,1,,False,1
+11,2024-04-13,2024,Eden Gardens,2,DC,MI,2,4,Axar Patel,Suryakumar Yadav,6,0,6,,False,1
+11,2024-04-13,2024,Eden Gardens,2,DC,MI,2,5,Rishabh Pant,Suryakumar Yadav,0,2,2,,False,1
+11,2024-04-13,2024,Eden Gardens,2,DC,MI,2,6,David Warner,Ishan Kishan,6,0,6,,False,1
+12,2024-04-15,2024,Chepauk,1,SRH,KKR,1,1,Abhishek Sharma,Sunil Narine,0,0,0,,False,1
+12,2024-04-15,2024,Chepauk,1,SRH,KKR,1,2,Pat Cummins,Rinku Singh,1,0,1,,False,1
+12,2024-04-15,2024,Chepauk,1,SRH,KKR,1,3,Abhishek Sharma,Andre Russell,1,0,1,,False,1
+12,2024-04-15,2024,Chepauk,1,SRH,KKR,1,4,Pat Cummins,Sunil Narine,2,0,2,,False,1
+12,2024-04-15,2024,Chepauk,1,SRH,KKR,1,5,Abhishek Sharma,Rinku Singh,4,0,4,,False,1
+12,2024-04-15,2024,Chepauk,1,SRH,KKR,1,6,Travis Head,Sunil Narine,2,0,2,,False,1
+12,2024-04-15,2024,Chepauk,1,SRH,KKR,2,1,Abhishek Sharma,Andre Russell,0,0,0,,False,1
+12,2024-04-15,2024,Chepauk,1,SRH,KKR,2,2,Pat Cummins,Rinku Singh,4,0,4,,False,1
+12,2024-04-15,2024,Chepauk,1,SRH,KKR,2,3,Pat Cummins,Shreyas Iyer,4,0,4,,False,1
+12,2024-04-15,2024,Chepauk,1,SRH,KKR,2,4,Abhishek Sharma,Andre Russell,0,0,0,,False,1
+12,2024-04-15,2024,Chepauk,1,SRH,KKR,2,5,Pat Cummins,Shreyas Iyer,0,0,0,,False,1
+12,2024-04-15,2024,Chepauk,1,SRH,KKR,2,6,Pat Cummins,Sunil Narine,2,0,2,,False,1
+12,2024-04-15,2024,Chepauk,2,KKR,SRH,1,1,Shreyas Iyer,Heinrich Klaasen,0,0,0,,False,1
+12,2024-04-15,2024,Chepauk,2,KKR,SRH,1,2,Shreyas Iyer,Travis Head,2,0,2,,False,1
+12,2024-04-15,2024,Chepauk,2,KKR,SRH,1,3,Andre Russell,Heinrich Klaasen,0,1,1,,False,1
+12,2024-04-15,2024,Chepauk,2,KKR,SRH,1,4,Rinku Singh,Pat Cummins,0,0,0,,False,1
+12,2024-04-15,2024,Chepauk,2,KKR,SRH,1,5,Shreyas Iyer,Abhishek Sharma,1,0,1,caught,True,1
+12,2024-04-15,2024,Chepauk,2,KKR,SRH,1,6,Rinku Singh,Heinrich Klaasen,1,0,1,,False,1
+12,2024-04-15,2024,Chepauk,2,KKR,SRH,2,1,Sunil Narine,Pat Cummins,2,0,2,,False,1
+12,2024-04-15,2024,Chepauk,2,KKR,SRH,2,2,Sunil Narine,Heinrich Klaasen,6,0,6,,False,1
+12,2024-04-15,2024,Chepauk,2,KKR,SRH,2,3,Andre Russell,Pat Cummins,4,0,4,,False,1
+12,2024-04-15,2024,Chepauk,2,KKR,SRH,2,4,Andre Russell,Heinrich Klaasen,2,0,2,,False,1
+12,2024-04-15,2024,Chepauk,2,KKR,SRH,2,5,Sunil Narine,Travis Head,0,0,0,,False,1
+12,2024-04-15,2024,Chepauk,2,KKR,SRH,2,6,Sunil Narine,Travis Head,2,0,2,caught,True,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,1,MI,DC,1,1,Ishan Kishan,Rishabh Pant,4,0,4,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,1,MI,DC,1,2,Ishan Kishan,Axar Patel,2,0,2,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,1,MI,DC,1,3,Suryakumar Yadav,Prithvi Shaw,2,0,2,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,1,MI,DC,1,4,Suryakumar Yadav,Rishabh Pant,1,0,1,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,1,MI,DC,1,5,Ishan Kishan,David Warner,2,1,3,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,1,MI,DC,1,6,Tilak Varma,Rishabh Pant,1,0,1,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,1,MI,DC,2,1,Suryakumar Yadav,Prithvi Shaw,1,0,1,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,1,MI,DC,2,2,Suryakumar Yadav,Prithvi Shaw,1,0,1,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,1,MI,DC,2,3,Rohit Sharma,David Warner,0,0,0,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,1,MI,DC,2,4,Ishan Kishan,Prithvi Shaw,4,0,4,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,1,MI,DC,2,5,Rohit Sharma,David Warner,1,0,1,bowled,True,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,1,MI,DC,2,6,Rohit Sharma,Axar Patel,2,0,2,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,2,DC,MI,1,1,David Warner,Rohit Sharma,4,0,4,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,2,DC,MI,1,2,Rishabh Pant,Ishan Kishan,0,0,0,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,2,DC,MI,1,3,David Warner,Ishan Kishan,1,0,1,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,2,DC,MI,1,4,Axar Patel,Ishan Kishan,1,0,1,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,2,DC,MI,1,5,Axar Patel,Ishan Kishan,1,0,1,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,2,DC,MI,1,6,Axar Patel,Suryakumar Yadav,6,0,6,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,2,DC,MI,2,1,Rishabh Pant,Rohit Sharma,1,0,1,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,2,DC,MI,2,2,Rishabh Pant,Tilak Varma,1,0,1,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,2,DC,MI,2,3,Prithvi Shaw,Rohit Sharma,1,0,1,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,2,DC,MI,2,4,David Warner,Rohit Sharma,4,1,5,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,2,DC,MI,2,5,David Warner,,0,0,0,,False,1
+13,2024-04-17,2024,Sawai Mansingh Stadium,2,DC,MI,2,6,Rishabh Pant,Rohit Sharma,2,1,3,,False,1
+14,2024-04-19,2024,Wankhede Stadium,1,RR,DC,1,1,Yashasvi Jaiswal,David Warner,4,0,4,,False,1
+14,2024-04-19,2024,Wankhede Stadium,1,RR,DC,1,2,Sanju Samson,Prithvi Shaw,1,0,1,,False,1
+14,2024-04-19,2024,Wankhede Stadium,1,RR,DC,1,3,Riyan Parag,Prithvi Shaw,1,0,1,,False,1
+14,2024-04-19,2024,Wankhede Stadium,1,RR,DC,1,4,Jos Buttler,Prithvi Shaw,1,0,1,,False,1
+14,2024-04-19,2024,Wankhede Stadium,1,RR,DC,1,5,Riyan Parag,David Warner,4,0,4,,False,1
+14,2024-04-19,2024,Wankhede Stadium,1,RR,DC,1,6,Sanju Samson,Rishabh Pant,4,0,4,,False,1
+14,2024-04-19,2024,Wankhede Stadium,1,RR,DC,2,1,Sanju Samson,David Warner,6,1,7,,False,1
+14,2024-04-19,2024,Wankhede Stadium,1,RR,DC,2,2,Riyan Parag,David Warner,1,0,1,,False,1
+14,2024-04-19,2024,Wankhede Stadium,1,RR,DC,2,3,Jos Buttler,Rishabh Pant,6,0,6,,False,1
+14,2024-04-19,2024,Wankhede Stadium,1,RR,DC,2,4,Yashasvi Jaiswal,Rishabh Pant,1,0,1,,False,1
+14,2024-04-19,2024,Wankhede Stadium,1,RR,DC,2,5,Sanju Samson,Prithvi Shaw,3,0,3,,False,1
+14,2024-04-19,2024,Wankhede Stadium,1,RR,DC,2,6,Riyan Parag,Rishabh Pant,1,0,1,,False,1
+14,2024-04-19,2024,Wankhede Stadium,2,DC,RR,1,1,Prithvi Shaw,Jos Buttler,1,1,2,,False,1
+14,2024-04-19,2024,Wankhede Stadium,2,DC,RR,1,2,David Warner,Riyan Parag,0,0,0,,False,1
+14,2024-04-19,2024,Wankhede Stadium,2,DC,RR,1,3,Axar Patel,Yashasvi Jaiswal,1,0,1,,False,1
+14,2024-04-19,2024,Wankhede Stadium,2,DC,RR,1,4,Axar Patel,Sanju Samson,1,0,1,bowled,True,1
+14,2024-04-19,2024,Wankhede Stadium,2,DC,RR,1,5,Prithvi Shaw,Jos Buttler,4,0,4,,False,1
+14,2024-04-19,2024,Wankhede Stadium,2,DC,RR,1,6,David Warner,Riyan Parag,1,0,1,,False,1
+14,2024-04-19,2024,Wankhede Stadium,2,DC,RR,2,1,Prithvi Shaw,Jos Buttler,1,0,1,,False,1
+14,2024-04-19,2024,Wankhede Stadium,2,DC,RR,2,2,Rishabh Pant,Yashasvi Jaiswal,2,0,2,,False,1
+14,2024-04-19,2024,Wankhede Stadium,2,DC,RR,2,3,David Warner,Yashasvi Jaiswal,4,0,4,,False,1
+14,2024-04-19,2024,Wankhede Stadium,2,DC,RR,2,4,Prithvi Shaw,Yashasvi Jaiswal,6,0,6,,False,1
+14,2024-04-19,2024,Wankhede Stadium,2,DC,RR,2,5,Prithvi Shaw,Jos Buttler,1,0,1,,False,1
+14,2024-04-19,2024,Wankhede Stadium,2,DC,RR,2,6,Axar Patel,Sanju Samson,4,0,4,run out,True,1
+15,2024-04-21,2024,Wankhede Stadium,1,DC,KKR,1,1,Prithvi Shaw,Sunil Narine,6,0,6,,False,1
+15,2024-04-21,2024,Wankhede Stadium,1,DC,KKR,1,2,Rishabh Pant,Rinku Singh,1,0,1,,False,1
+15,2024-04-21,2024,Wankhede Stadium,1,DC,KKR,1,3,Axar Patel,Sunil Narine,1,0,1,,False,1
+15,2024-04-21,2024,Wankhede Stadium,1,DC,KKR,1,4,Rishabh Pant,Rinku Singh,1,0,1,,False,1
+15,2024-04-21,2024,Wankhede Stadium,1,DC,KKR,1,5,Axar Patel,Sunil Narine,4,0,4,,False,1
+15,2024-04-21,2024,Wankhede Stadium,1,DC,KKR,1,6,Prithvi Shaw,Andre Russell,4,1,5,,False,1
+15,2024-04-21,2024,Wankhede Stadium,1,DC,KKR,2,1,Rishabh Pant,Rinku Singh,4,0,4,,False,1
+15,2024-04-21,2024,Wankhede Stadium,1,DC,KKR,2,2,Rishabh Pant,Shreyas Iyer,1,0,1,,False,1
+15,2024-04-21,2024,Wankhede Stadium,1,DC,KKR,2,3,Prithvi Shaw,Rinku Singh,0,4,4,,False,1
+15,2024-04-21,2024,Wankhede Stadium,1,DC,KKR,2,4,Prithvi Shaw,Rinku Singh,0,0,0,,False,1
+15,2024-04-21,2024,Wankhede Stadium,1,DC,KKR,2,5,David Warner,Sunil Narine,0,0,0,,False,1
+15,2024-04-21,2024,Wankhede Stadium,1,DC,KKR,2,6,Prithvi Shaw,Sunil Narine,0,0,0,,False,1
+15,2024-04-21,2024,Wankhede Stadium,2,KKR,DC,1,1,Sunil Narine,Rishabh Pant,6,1,7,,False,1
+15,2024-04-21,2024,Wankhede Stadium,2,KKR,DC,1,2,Rinku Singh,Rishabh Pant,3,0,3,,False,1
+15,2024-04-21,2024,Wankhede Stadium,2,KKR,DC,1,3,Sunil Narine,David Warner,6,0,6,,False,1
+15,2024-04-21,2024,Wankhede Stadium,2,KKR,DC,1,4,Rinku Singh,Rishabh Pant,1,0,1,,False,1
+15,2024-04-21,2024,Wankhede Stadium,2,KKR,DC,1,5,Shreyas Iyer,Rishabh Pant,6,1,7,,False,1
+15,2024-04-21,2024,Wankhede Stadium,2,KKR,DC,1,6,Sunil Narine,Rishabh Pant,0,0,0,,False,1
+15,2024-04-21,2024,Wankhede Stadium,2,KKR,DC,2,1,Rinku Singh,Axar Patel,0,0,0,,False,1
+15,2024-04-21,2024,Wankhede Stadium,2,KKR,DC,2,2,Sunil Narine,Axar Patel,2,0,2,,False,1
+15,2024-04-21,2024,Wankhede Stadium,2,KKR,DC,2,3,Sunil Narine,David Warner,1,0,1,,False,1
+15,2024-04-21,2024,Wankhede Stadium,2,KKR,DC,2,4,Shreyas Iyer,Prithvi Shaw,1,0,1,,False,1
+15,2024-04-21,2024,Wankhede Stadium,2,KKR,DC,2,5,Rinku Singh,Rishabh Pant,3,0,3,,False,1
+15,2024-04-21,2024,Wankhede Stadium,2,KKR,DC,2,6,Rinku Singh,Prithvi Shaw,6,1,7,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,1,MI,KKR,1,1,Suryakumar Yadav,Sunil Narine,2,0,2,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,1,MI,KKR,1,2,Rohit Sharma,Rinku Singh,0,0,0,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,1,MI,KKR,1,3,Suryakumar Yadav,Andre Russell,3,0,3,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,1,MI,KKR,1,4,Ishan Kishan,Andre Russell,1,0,1,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,1,MI,KKR,1,5,Tilak Varma,Sunil Narine,4,0,4,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,1,MI,KKR,1,6,Suryakumar Yadav,Sunil Narine,0,2,2,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,1,MI,KKR,2,1,Ishan Kishan,Sunil Narine,4,0,4,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,1,MI,KKR,2,2,Rohit Sharma,Sunil Narine,6,4,10,caught,True,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,1,MI,KKR,2,3,Ishan Kishan,Rinku Singh,1,1,2,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,1,MI,KKR,2,4,Ishan Kishan,Rinku Singh,6,0,6,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,1,MI,KKR,2,5,Ishan Kishan,Rinku Singh,1,0,1,caught,True,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,1,MI,KKR,2,6,Ishan Kishan,Rinku Singh,1,0,1,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,2,KKR,MI,1,1,Rinku Singh,Suryakumar Yadav,0,0,0,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,2,KKR,MI,1,2,Sunil Narine,Ishan Kishan,2,0,2,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,2,KKR,MI,1,3,Rinku Singh,Ishan Kishan,0,0,0,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,2,KKR,MI,1,4,Sunil Narine,Rohit Sharma,0,0,0,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,2,KKR,MI,1,5,Sunil Narine,Rohit Sharma,1,0,1,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,2,KKR,MI,1,6,Andre Russell,Suryakumar Yadav,0,1,1,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,2,KKR,MI,2,1,Rinku Singh,Ishan Kishan,0,0,0,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,2,KKR,MI,2,2,Sunil Narine,Rohit Sharma,1,1,2,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,2,KKR,MI,2,3,Andre Russell,Tilak Varma,0,0,0,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,2,KKR,MI,2,4,Shreyas Iyer,Tilak Varma,1,1,2,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,2,KKR,MI,2,5,Rinku Singh,Rohit Sharma,1,0,1,,False,1
+16,2024-04-23,2024,M. Chinnaswamy Stadium,2,KKR,MI,2,6,Rinku Singh,Rohit Sharma,0,0,0,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,1,SRH,CSK,1,1,Abhishek Sharma,Shivam Dube,4,0,4,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,1,SRH,CSK,1,2,Abhishek Sharma,Ravindra Jadeja,0,0,0,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,1,SRH,CSK,1,3,Travis Head,Shivam Dube,0,1,1,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,1,SRH,CSK,1,4,Heinrich Klaasen,Ruturaj Gaikwad,0,0,0,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,1,SRH,CSK,1,5,Abhishek Sharma,MS Dhoni,0,0,0,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,1,SRH,CSK,1,6,Abhishek Sharma,Ruturaj Gaikwad,0,0,0,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,1,SRH,CSK,2,1,Travis Head,Ravindra Jadeja,6,0,6,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,1,SRH,CSK,2,2,Pat Cummins,MS Dhoni,6,0,6,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,1,SRH,CSK,2,3,Heinrich Klaasen,Ravindra Jadeja,4,0,4,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,1,SRH,CSK,2,4,Heinrich Klaasen,MS Dhoni,4,0,4,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,1,SRH,CSK,2,5,Travis Head,MS Dhoni,4,0,4,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,1,SRH,CSK,2,6,Travis Head,MS Dhoni,0,0,0,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,2,CSK,SRH,1,1,Ravindra Jadeja,Travis Head,0,2,2,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,2,CSK,SRH,1,2,Ruturaj Gaikwad,Heinrich Klaasen,4,1,5,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,2,CSK,SRH,1,3,Ruturaj Gaikwad,Travis Head,4,0,4,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,2,CSK,SRH,1,4,Ruturaj Gaikwad,Heinrich Klaasen,0,0,0,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,2,CSK,SRH,1,5,Ruturaj Gaikwad,Heinrich Klaasen,0,0,0,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,2,CSK,SRH,1,6,Ravindra Jadeja,Travis Head,0,0,0,caught,True,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,2,CSK,SRH,2,1,Shivam Dube,Heinrich Klaasen,1,1,2,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,2,CSK,SRH,2,2,Ravindra Jadeja,Abhishek Sharma,0,0,0,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,2,CSK,SRH,2,3,Ravindra Jadeja,Heinrich Klaasen,2,0,2,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,2,CSK,SRH,2,4,MS Dhoni,Heinrich Klaasen,2,0,2,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,2,CSK,SRH,2,5,Ravindra Jadeja,Travis Head,0,0,0,,False,1
+17,2024-04-25,2024,Sawai Mansingh Stadium,2,CSK,SRH,2,6,Shivam Dube,Heinrich Klaasen,6,0,6,caught,True,1
+18,2024-04-27,2024,Chepauk,1,PBKS,CSK,1,1,Shikhar Dhawan,MS Dhoni,4,0,4,,False,1
+18,2024-04-27,2024,Chepauk,1,PBKS,CSK,1,2,Shikhar Dhawan,Ravindra Jadeja,1,0,1,,False,1
+18,2024-04-27,2024,Chepauk,1,PBKS,CSK,1,3,Liam Livingstone,MS Dhoni,4,0,4,,False,1
+18,2024-04-27,2024,Chepauk,1,PBKS,CSK,1,4,Liam Livingstone,Shivam Dube,1,0,1,,False,1
+18,2024-04-27,2024,Chepauk,1,PBKS,CSK,1,5,Arshdeep Singh,Shivam Dube,4,0,4,,False,1
+18,2024-04-27,2024,Chepauk,1,PBKS,CSK,1,6,Liam Livingstone,Ravindra Jadeja,4,0,4,,False,1
+18,2024-04-27,2024,Chepauk,1,PBKS,CSK,2,1,Shikhar Dhawan,Ravindra Jadeja,4,0,4,,False,1
+18,2024-04-27,2024,Chepauk,1,PBKS,CSK,2,2,Jitesh Sharma,Ruturaj Gaikwad,1,4,5,,False,1
+18,2024-04-27,2024,Chepauk,1,PBKS,CSK,2,3,Jitesh Sharma,Shivam Dube,1,0,1,,False,1
+18,2024-04-27,2024,Chepauk,1,PBKS,CSK,2,4,Jitesh Sharma,Ruturaj Gaikwad,1,0,1,,False,1
+18,2024-04-27,2024,Chepauk,1,PBKS,CSK,2,5,Arshdeep Singh,Shivam Dube,4,0,4,,False,1
+18,2024-04-27,2024,Chepauk,1,PBKS,CSK,2,6,Arshdeep Singh,MS Dhoni,0,0,0,,False,1
+18,2024-04-27,2024,Chepauk,2,CSK,PBKS,1,1,MS Dhoni,Jitesh Sharma,0,1,1,,False,1
+18,2024-04-27,2024,Chepauk,2,CSK,PBKS,1,2,Ruturaj Gaikwad,Shikhar Dhawan,0,0,0,,False,1
+18,2024-04-27,2024,Chepauk,2,CSK,PBKS,1,3,Shivam Dube,Arshdeep Singh,0,0,0,,False,1
+18,2024-04-27,2024,Chepauk,2,CSK,PBKS,1,4,Ravindra Jadeja,Arshdeep Singh,1,0,1,,False,1
+18,2024-04-27,2024,Chepauk,2,CSK,PBKS,1,5,Ruturaj Gaikwad,Shikhar Dhawan,1,0,1,,False,1
+18,2024-04-27,2024,Chepauk,2,CSK,PBKS,1,6,Ravindra Jadeja,Liam Livingstone,1,0,1,,False,1
+18,2024-04-27,2024,Chepauk,2,CSK,PBKS,2,1,Ravindra Jadeja,Jitesh Sharma,4,2,6,,False,1
+18,2024-04-27,2024,Chepauk,2,CSK,PBKS,2,2,Shivam Dube,Jitesh Sharma,2,0,2,,False,1
+18,2024-04-27,2024,Chepauk,2,CSK,PBKS,2,3,MS Dhoni,Shikhar Dhawan,1,0,1,,False,1
+18,2024-04-27,2024,Chepauk,2,CSK,PBKS,2,4,Ravindra Jadeja,Liam Livingstone,2,0,2,,False,1
+18,2024-04-27,2024,Chepauk,2,CSK,PBKS,2,5,MS Dhoni,Arshdeep Singh,1,0,1,,False,1
+18,2024-04-27,2024,Chepauk,2,CSK,PBKS,2,6,Shivam Dube,Shikhar Dhawan,0,0,0,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,1,DC,RCB,1,1,Axar Patel,Dinesh Karthik,1,0,1,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,1,DC,RCB,1,2,David Warner,Faf du Plessis,4,0,4,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,1,DC,RCB,1,3,David Warner,Faf du Plessis,1,0,1,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,1,DC,RCB,1,4,Rishabh Pant,Virat Kohli,1,0,1,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,1,DC,RCB,1,5,Prithvi Shaw,Dinesh Karthik,0,0,0,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,1,DC,RCB,1,6,Axar Patel,Faf du Plessis,4,0,4,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,1,DC,RCB,2,1,Axar Patel,Virat Kohli,3,0,3,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,1,DC,RCB,2,2,David Warner,Dinesh Karthik,4,1,5,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,1,DC,RCB,2,3,Prithvi Shaw,Virat Kohli,2,0,2,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,1,DC,RCB,2,4,Rishabh Pant,Faf du Plessis,1,0,1,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,1,DC,RCB,2,5,Prithvi Shaw,Rajat Patidar,6,1,7,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,1,DC,RCB,2,6,Rishabh Pant,Faf du Plessis,1,0,1,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,2,RCB,DC,1,1,Dinesh Karthik,Axar Patel,2,0,2,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,2,RCB,DC,1,2,Faf du Plessis,Rishabh Pant,1,0,1,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,2,RCB,DC,1,3,Rajat Patidar,Prithvi Shaw,0,0,0,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,2,RCB,DC,1,4,Dinesh Karthik,Axar Patel,1,0,1,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,2,RCB,DC,1,5,Rajat Patidar,David Warner,1,0,1,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,2,RCB,DC,1,6,Dinesh Karthik,Rishabh Pant,1,0,1,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,2,RCB,DC,2,1,Faf du Plessis,David Warner,0,0,0,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,2,RCB,DC,2,2,Faf du Plessis,Prithvi Shaw,0,0,0,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,2,RCB,DC,2,3,Rajat Patidar,Axar Patel,1,0,1,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,2,RCB,DC,2,4,Faf du Plessis,Axar Patel,0,0,0,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,2,RCB,DC,2,5,Dinesh Karthik,David Warner,6,0,6,,False,1
+19,2024-04-29,2024,M. Chinnaswamy Stadium,2,RCB,DC,2,6,Dinesh Karthik,Axar Patel,6,4,10,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,1,KKR,PBKS,1,1,Shreyas Iyer,Jitesh Sharma,1,0,1,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,1,KKR,PBKS,1,2,Rinku Singh,Jitesh Sharma,4,0,4,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,1,KKR,PBKS,1,3,Rinku Singh,Jitesh Sharma,0,0,0,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,1,KKR,PBKS,1,4,Andre Russell,Jitesh Sharma,0,1,1,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,1,KKR,PBKS,1,5,Andre Russell,Liam Livingstone,0,0,0,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,1,KKR,PBKS,1,6,Sunil Narine,Liam Livingstone,4,0,4,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,1,KKR,PBKS,2,1,Andre Russell,Arshdeep Singh,6,0,6,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,1,KKR,PBKS,2,2,Sunil Narine,Jitesh Sharma,0,0,0,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,1,KKR,PBKS,2,3,Andre Russell,Liam Livingstone,4,0,4,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,1,KKR,PBKS,2,4,Rinku Singh,Arshdeep Singh,3,0,3,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,1,KKR,PBKS,2,5,Shreyas Iyer,Jitesh Sharma,0,0,0,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,1,KKR,PBKS,2,6,Rinku Singh,Arshdeep Singh,2,1,3,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,2,PBKS,KKR,1,1,Jitesh Sharma,Shreyas Iyer,3,0,3,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,2,PBKS,KKR,1,2,Shikhar Dhawan,Shreyas Iyer,0,0,0,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,2,PBKS,KKR,1,3,Jitesh Sharma,Rinku Singh,6,0,6,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,2,PBKS,KKR,1,4,Arshdeep Singh,Sunil Narine,4,0,4,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,2,PBKS,KKR,1,5,Shikhar Dhawan,Andre Russell,6,0,6,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,2,PBKS,KKR,1,6,Arshdeep Singh,Shreyas Iyer,6,0,6,caught,True,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,2,PBKS,KKR,2,1,Liam Livingstone,Sunil Narine,2,0,2,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,2,PBKS,KKR,2,2,Jitesh Sharma,Rinku Singh,4,0,4,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,2,PBKS,KKR,2,3,Jitesh Sharma,Rinku Singh,1,2,3,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,2,PBKS,KKR,2,4,Shikhar Dhawan,Rinku Singh,6,0,6,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,2,PBKS,KKR,2,5,Arshdeep Singh,Sunil Narine,2,0,2,,False,1
+20,2024-05-01,2024,Sawai Mansingh Stadium,2,PBKS,KKR,2,6,Arshdeep Singh,Rinku Singh,0,0,0,,False,1
+21,2024-05-03,2024,Chepauk,1,RR,PBKS,1,1,Jos Buttler,Jitesh Sharma,0,0,0,,False,1
+21,2024-05-03,2024,Chepauk,1,RR,PBKS,1,2,Jos Buttler,Liam Livingstone,2,0,2,,False,1
+21,2024-05-03,2024,Chepauk,1,RR,PBKS,1,3,Jos Buttler,Shikhar Dhawan,2,0,2,,False,1
+21,2024-05-03,2024,Chepauk,1,RR,PBKS,1,4,Sanju Samson,Shikhar Dhawan,2,0,2,,False,1
+21,2024-05-03,2024,Chepauk,1,RR,PBKS,1,5,Yashasvi Jaiswal,Arshdeep Singh,4,0,4,,False,1
+21,2024-05-03,2024,Chepauk,1,RR,PBKS,1,6,Yashasvi Jaiswal,Jitesh Sharma,6,0,6,,False,1
+21,2024-05-03,2024,Chepauk,1,RR,PBKS,2,1,Riyan Parag,Shikhar Dhawan,0,0,0,,False,1
+21,2024-05-03,2024,Chepauk,1,RR,PBKS,2,2,Yashasvi Jaiswal,Shikhar Dhawan,4,0,4,,False,1
+21,2024-05-03,2024,Chepauk,1,RR,PBKS,2,3,Yashasvi Jaiswal,Shikhar Dhawan,2,2,4,,False,1
+21,2024-05-03,2024,Chepauk,1,RR,PBKS,2,4,Yashasvi Jaiswal,Liam Livingstone,1,0,1,,False,1
+21,2024-05-03,2024,Chepauk,1,RR,PBKS,2,5,Riyan Parag,Liam Livingstone,0,0,0,,False,1
+21,2024-05-03,2024,Chepauk,1,RR,PBKS,2,6,Jos Buttler,Shikhar Dhawan,1,0,1,,False,1
+21,2024-05-03,2024,Chepauk,2,PBKS,RR,1,1,Jitesh Sharma,Riyan Parag,4,0,4,,False,1
+21,2024-05-03,2024,Chepauk,2,PBKS,RR,1,2,Jitesh Sharma,Jos Buttler,0,0,0,,False,1
+21,2024-05-03,2024,Chepauk,2,PBKS,RR,1,3,Liam Livingstone,Sanju Samson,1,0,1,,False,1
+21,2024-05-03,2024,Chepauk,2,PBKS,RR,1,4,Arshdeep Singh,Sanju Samson,0,0,0,,False,1
+21,2024-05-03,2024,Chepauk,2,PBKS,RR,1,5,Liam Livingstone,Yashasvi Jaiswal,6,0,6,,False,1
+21,2024-05-03,2024,Chepauk,2,PBKS,RR,1,6,Liam Livingstone,Jos Buttler,2,0,2,,False,1
+21,2024-05-03,2024,Chepauk,2,PBKS,RR,2,1,Shikhar Dhawan,Riyan Parag,0,0,0,,False,1
+21,2024-05-03,2024,Chepauk,2,PBKS,RR,2,2,Shikhar Dhawan,Riyan Parag,1,0,1,,False,1
+21,2024-05-03,2024,Chepauk,2,PBKS,RR,2,3,Arshdeep Singh,Yashasvi Jaiswal,0,0,0,,False,1
+21,2024-05-03,2024,Chepauk,2,PBKS,RR,2,4,Liam Livingstone,Jos Buttler,0,0,0,caught,True,1
+21,2024-05-03,2024,Chepauk,2,PBKS,RR,2,5,Jitesh Sharma,Jos Buttler,1,0,1,,False,1
+21,2024-05-03,2024,Chepauk,2,PBKS,RR,2,6,Arshdeep Singh,Jos Buttler,1,0,1,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,1,DC,SRH,1,1,Axar Patel,Heinrich Klaasen,0,0,0,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,1,DC,SRH,1,2,David Warner,Heinrich Klaasen,1,0,1,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,1,DC,SRH,1,3,David Warner,Abhishek Sharma,4,0,4,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,1,DC,SRH,1,4,Axar Patel,Pat Cummins,2,0,2,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,1,DC,SRH,1,5,Axar Patel,Travis Head,1,0,1,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,1,DC,SRH,1,6,Rishabh Pant,Abhishek Sharma,0,2,2,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,1,DC,SRH,2,1,Axar Patel,Pat Cummins,4,0,4,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,1,DC,SRH,2,2,Rishabh Pant,Travis Head,0,0,0,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,1,DC,SRH,2,3,David Warner,Travis Head,4,0,4,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,1,DC,SRH,2,4,Prithvi Shaw,Pat Cummins,2,2,4,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,1,DC,SRH,2,5,Prithvi Shaw,Travis Head,1,2,3,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,1,DC,SRH,2,6,David Warner,Travis Head,0,0,0,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,2,SRH,DC,1,1,Abhishek Sharma,Prithvi Shaw,1,0,1,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,2,SRH,DC,1,2,Travis Head,David Warner,1,0,1,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,2,SRH,DC,1,3,Abhishek Sharma,Axar Patel,1,1,2,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,2,SRH,DC,1,4,Travis Head,Axar Patel,4,0,4,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,2,SRH,DC,1,5,Heinrich Klaasen,Prithvi Shaw,0,0,0,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,2,SRH,DC,1,6,Heinrich Klaasen,Rishabh Pant,0,0,0,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,2,SRH,DC,2,1,Heinrich Klaasen,David Warner,0,1,1,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,2,SRH,DC,2,2,Pat Cummins,Rishabh Pant,2,0,2,run out,True,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,2,SRH,DC,2,3,Heinrich Klaasen,David Warner,4,0,4,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,2,SRH,DC,2,4,Pat Cummins,David Warner,0,1,1,,False,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,2,SRH,DC,2,5,Heinrich Klaasen,Prithvi Shaw,2,0,2,lbw,True,1
+22,2024-05-05,2024,Sawai Mansingh Stadium,2,SRH,DC,2,6,Pat Cummins,Rishabh Pant,0,0,0,,False,1
+23,2024-05-07,2024,Wankhede Stadium,1,RCB,PBKS,1,1,Dinesh Karthik,Liam Livingstone,2,0,2,,False,1
+23,2024-05-07,2024,Wankhede Stadium,1,RCB,PBKS,1,2,Virat Kohli,Jitesh Sharma,2,0,2,,False,1
+23,2024-05-07,2024,Wankhede Stadium,1,RCB,PBKS,1,3,Virat Kohli,Liam Livingstone,1,0,1,,False,1
+23,2024-05-07,2024,Wankhede Stadium,1,RCB,PBKS,1,4,Dinesh Karthik,Arshdeep Singh,0,0,0,,False,1
+23,2024-05-07,2024,Wankhede Stadium,1,RCB,PBKS,1,5,Dinesh Karthik,Jitesh Sharma,6,0,6,,False,1
+23,2024-05-07,2024,Wankhede Stadium,1,RCB,PBKS,1,6,Virat Kohli,Liam Livingstone,0,0,0,,False,1
+23,2024-05-07,2024,Wankhede Stadium,1,RCB,PBKS,2,1,Virat Kohli,Jitesh Sharma,4,0,4,,False,1
+23,2024-05-07,2024,Wankhede Stadium,1,RCB,PBKS,2,2,Faf du Plessis,Shikhar Dhawan,1,0,1,,False,1
+23,2024-05-07,2024,Wankhede Stadium,1,RCB,PBKS,2,3,Faf du Plessis,Arshdeep Singh,4,1,5,,False,1
+23,2024-05-07,2024,Wankhede Stadium,1,RCB,PBKS,2,4,Rajat Patidar,Liam Livingstone,2,0,2,,False,1
+23,2024-05-07,2024,Wankhede Stadium,1,RCB,PBKS,2,5,Rajat Patidar,Jitesh Sharma,4,1,5,,False,1
+23,2024-05-07,2024,Wankhede Stadium,1,RCB,PBKS,2,6,Rajat Patidar,Arshdeep Singh,4,0,4,,False,1
+23,2024-05-07,2024,Wankhede Stadium,2,PBKS,RCB,1,1,Arshdeep Singh,Rajat Patidar,1,0,1,,False,1
+23,2024-05-07,2024,Wankhede Stadium,2,PBKS,RCB,1,2,Liam Livingstone,Faf du Plessis,4,0,4,lbw,True,1
+23,2024-05-07,2024,Wankhede Stadium,2,PBKS,RCB,1,3,Arshdeep Singh,Dinesh Karthik,0,1,1,,False,1
+23,2024-05-07,2024,Wankhede Stadium,2,PBKS,RCB,1,4,Shikhar Dhawan,Faf du Plessis,1,0,1,caught,True,1
+23,2024-05-07,2024,Wankhede Stadium,2,PBKS,RCB,1,5,Jitesh Sharma,Virat Kohli,1,0,1,,False,1
+23,2024-05-07,2024,Wankhede Stadium,2,PBKS,RCB,1,6,Liam Livingstone,Rajat Patidar,6,0,6,,False,1
+23,2024-05-07,2024,Wankhede Stadium,2,PBKS,RCB,2,1,Arshdeep Singh,Virat Kohli,2,4,6,,False,1
+23,2024-05-07,2024,Wankhede Stadium,2,PBKS,RCB,2,2,Jitesh Sharma,Virat Kohli,4,0,4,,False,1
+23,2024-05-07,2024,Wankhede Stadium,2,PBKS,RCB,2,3,Shikhar Dhawan,Faf du Plessis,4,0,4,,False,1
+23,2024-05-07,2024,Wankhede Stadium,2,PBKS,RCB,2,4,Jitesh Sharma,Virat Kohli,0,0,0,,False,1
+23,2024-05-07,2024,Wankhede Stadium,2,PBKS,RCB,2,5,Shikhar Dhawan,Virat Kohli,0,0,0,bowled,True,1
+23,2024-05-07,2024,Wankhede Stadium,2,PBKS,RCB,2,6,Liam Livingstone,Virat Kohli,0,0,0,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,1,KKR,CSK,1,1,Shreyas Iyer,MS Dhoni,2,0,2,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,1,KKR,CSK,1,2,Sunil Narine,Ravindra Jadeja,1,1,2,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,1,KKR,CSK,1,3,Sunil Narine,Ruturaj Gaikwad,2,0,2,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,1,KKR,CSK,1,4,Sunil Narine,Shivam Dube,0,0,0,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,1,KKR,CSK,1,5,Andre Russell,Shivam Dube,6,1,7,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,1,KKR,CSK,1,6,Andre Russell,MS Dhoni,0,0,0,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,1,KKR,CSK,2,1,Shreyas Iyer,Shivam Dube,0,0,0,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,1,KKR,CSK,2,2,Rinku Singh,Shivam Dube,4,0,4,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,1,KKR,CSK,2,3,Sunil Narine,Ruturaj Gaikwad,0,0,0,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,1,KKR,CSK,2,4,Sunil Narine,Shivam Dube,4,0,4,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,1,KKR,CSK,2,5,Andre Russell,Ruturaj Gaikwad,1,0,1,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,1,KKR,CSK,2,6,Andre Russell,MS Dhoni,1,0,1,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,2,CSK,KKR,1,1,Ruturaj Gaikwad,Shreyas Iyer,6,0,6,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,2,CSK,KKR,1,2,MS Dhoni,Rinku Singh,2,0,2,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,2,CSK,KKR,1,3,MS Dhoni,Rinku Singh,0,0,0,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,2,CSK,KKR,1,4,Ravindra Jadeja,Sunil Narine,1,0,1,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,2,CSK,KKR,1,5,Ravindra Jadeja,Sunil Narine,0,1,1,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,2,CSK,KKR,1,6,Ruturaj Gaikwad,Shreyas Iyer,0,0,0,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,2,CSK,KKR,2,1,Shivam Dube,Shreyas Iyer,4,1,5,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,2,CSK,KKR,2,2,Ravindra Jadeja,Rinku Singh,0,0,0,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,2,CSK,KKR,2,3,MS Dhoni,Rinku Singh,0,0,0,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,2,CSK,KKR,2,4,Shivam Dube,Andre Russell,1,0,1,,False,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,2,CSK,KKR,2,5,MS Dhoni,Sunil Narine,4,0,4,run out,True,1
+24,2024-05-09,2024,Sawai Mansingh Stadium,2,CSK,KKR,2,6,MS Dhoni,Andre Russell,4,1,5,,False,1
+25,2024-05-11,2024,Chepauk,1,SRH,RCB,1,1,Heinrich Klaasen,Dinesh Karthik,0,1,1,,False,1
+25,2024-05-11,2024,Chepauk,1,SRH,RCB,1,2,Heinrich Klaasen,Virat Kohli,0,0,0,,False,1
+25,2024-05-11,2024,Chepauk,1,SRH,RCB,1,3,Abhishek Sharma,Rajat Patidar,4,1,5,,False,1
+25,2024-05-11,2024,Chepauk,1,SRH,RCB,1,4,Travis Head,Faf du Plessis,2,0,2,,False,1
+25,2024-05-11,2024,Chepauk,1,SRH,RCB,1,5,Travis Head,Faf du Plessis,4,0,4,,False,1
+25,2024-05-11,2024,Chepauk,1,SRH,RCB,1,6,Pat Cummins,Rajat Patidar,1,0,1,,False,1
+25,2024-05-11,2024,Chepauk,1,SRH,RCB,2,1,Travis Head,Virat Kohli,6,0,6,,False,1
+25,2024-05-11,2024,Chepauk,1,SRH,RCB,2,2,Travis Head,Virat Kohli,0,0,0,,False,1
+25,2024-05-11,2024,Chepauk,1,SRH,RCB,2,3,Travis Head,Virat Kohli,0,1,1,,False,1
+25,2024-05-11,2024,Chepauk,1,SRH,RCB,2,4,Travis Head,Faf du Plessis,6,2,8,,False,1
+25,2024-05-11,2024,Chepauk,1,SRH,RCB,2,5,Travis Head,Rajat Patidar,0,0,0,,False,1
+25,2024-05-11,2024,Chepauk,1,SRH,RCB,2,6,Abhishek Sharma,Faf du Plessis,4,2,6,,False,1
+25,2024-05-11,2024,Chepauk,2,RCB,SRH,1,1,Rajat Patidar,Heinrich Klaasen,4,0,4,,False,1
+25,2024-05-11,2024,Chepauk,2,RCB,SRH,1,2,Dinesh Karthik,Heinrich Klaasen,0,0,0,,False,1
+25,2024-05-11,2024,Chepauk,2,RCB,SRH,1,3,Dinesh Karthik,Heinrich Klaasen,0,0,0,,False,1
+25,2024-05-11,2024,Chepauk,2,RCB,SRH,1,4,Rajat Patidar,Pat Cummins,1,0,1,run out,True,1
+25,2024-05-11,2024,Chepauk,2,RCB,SRH,1,5,Faf du Plessis,Pat Cummins,1,0,1,,False,1
+25,2024-05-11,2024,Chepauk,2,RCB,SRH,1,6,Virat Kohli,Abhishek Sharma,4,1,5,,False,1
+25,2024-05-11,2024,Chepauk,2,RCB,SRH,2,1,Dinesh Karthik,Abhishek Sharma,2,1,3,,False,1
+25,2024-05-11,2024,Chepauk,2,RCB,SRH,2,2,Virat Kohli,Travis Head,4,0,4,,False,1
+25,2024-05-11,2024,Chepauk,2,RCB,SRH,2,3,Dinesh Karthik,Heinrich Klaasen,1,0,1,,False,1
+25,2024-05-11,2024,Chepauk,2,RCB,SRH,2,4,Dinesh Karthik,Heinrich Klaasen,1,0,1,,False,1
+25,2024-05-11,2024,Chepauk,2,RCB,SRH,2,5,Dinesh Karthik,Heinrich Klaasen,2,4,6,,False,1
+25,2024-05-11,2024,Chepauk,2,RCB,SRH,2,6,Rajat Patidar,Travis Head,3,0,3,,False,1
+26,2024-05-13,2024,Chepauk,1,KKR,SRH,1,1,Andre Russell,Pat Cummins,0,0,0,,False,1
+26,2024-05-13,2024,Chepauk,1,KKR,SRH,1,2,Andre Russell,Abhishek Sharma,1,4,5,,False,1
+26,2024-05-13,2024,Chepauk,1,KKR,SRH,1,3,Rinku Singh,Abhishek Sharma,1,0,1,,False,1
+26,2024-05-13,2024,Chepauk,1,KKR,SRH,1,4,Shreyas Iyer,Heinrich Klaasen,4,0,4,,False,1
+26,2024-05-13,2024,Chepauk,1,KKR,SRH,1,5,Shreyas Iyer,Pat Cummins,1,0,1,,False,1
+26,2024-05-13,2024,Chepauk,1,KKR,SRH,1,6,Andre Russell,Heinrich Klaasen,0,0,0,,False,1
+26,2024-05-13,2024,Chepauk,1,KKR,SRH,2,1,Sunil Narine,Travis Head,1,0,1,,False,1
+26,2024-05-13,2024,Chepauk,1,KKR,SRH,2,2,Rinku Singh,Travis Head,1,0,1,,False,1
+26,2024-05-13,2024,Chepauk,1,KKR,SRH,2,3,Rinku Singh,Heinrich Klaasen,2,0,2,,False,1
+26,2024-05-13,2024,Chepauk,1,KKR,SRH,2,4,Rinku Singh,Travis Head,1,0,1,,False,1
+26,2024-05-13,2024,Chepauk,1,KKR,SRH,2,5,Andre Russell,Heinrich Klaasen,1,0,1,,False,1
+26,2024-05-13,2024,Chepauk,1,KKR,SRH,2,6,Sunil Narine,Travis Head,0,0,0,,False,1
+26,2024-05-13,2024,Chepauk,2,SRH,KKR,1,1,Heinrich Klaasen,Shreyas Iyer,0,0,0,,False,1
+26,2024-05-13,2024,Chepauk,2,SRH,KKR,1,2,Heinrich Klaasen,Sunil Narine,3,0,3,,False,1
+26,2024-05-13,2024,Chepauk,2,SRH,KKR,1,3,Abhishek Sharma,Sunil Narine,1,0,1,,False,1
+26,2024-05-13,2024,Chepauk,2,SRH,KKR,1,4,Heinrich Klaasen,Shreyas Iyer,4,0,4,,False,1
+26,2024-05-13,2024,Chepauk,2,SRH,KKR,1,5,Pat Cummins,Sunil Narine,2,0,2,,False,1
+26,2024-05-13,2024,Chepauk,2,SRH,KKR,1,6,Travis Head,Shreyas Iyer,1,0,1,caught,True,1
+26,2024-05-13,2024,Chepauk,2,SRH,KKR,2,1,Pat Cummins,Sunil Narine,2,0,2,,False,1
+26,2024-05-13,2024,Chepauk,2,SRH,KKR,2,2,Pat Cummins,Sunil Narine,6,0,6,,False,1
+26,2024-05-13,2024,Chepauk,2,SRH,KKR,2,3,Abhishek Sharma,Rinku Singh,0,0,0,,False,1
+26,2024-05-13,2024,Chepauk,2,SRH,KKR,2,4,Heinrich Klaasen,Sunil Narine,1,0,1,,False,1
+26,2024-05-13,2024,Chepauk,2,SRH,KKR,2,5,Travis Head,Shreyas Iyer,4,0,4,,False,1
+26,2024-05-13,2024,Chepauk,2,SRH,KKR,2,6,Pat Cummins,Shreyas Iyer,0,0,0,,False,1
+27,2024-05-15,2024,Chepauk,1,KKR,RR,1,1,Sunil Narine,Jos Buttler,1,0,1,,False,1
+27,2024-05-15,2024,Chepauk,1,KKR,RR,1,2,Rinku Singh,Yashasvi Jaiswal,6,0,6,,False,1
+27,2024-05-15,2024,Chepauk,1,KKR,RR,1,3,Andre Russell,Yashasvi Jaiswal,1,0,1,,False,1
+27,2024-05-15,2024,Chepauk,1,KKR,RR,1,4,Andre Russell,Riyan Parag,0,0,0,,False,1
+27,2024-05-15,2024,Chepauk,1,KKR,RR,1,5,Andre Russell,Jos Buttler,1,0,1,,False,1
+27,2024-05-15,2024,Chepauk,1,KKR,RR,1,6,Andre Russell,Yashasvi Jaiswal,4,0,4,,False,1
+27,2024-05-15,2024,Chepauk,1,KKR,RR,2,1,Andre Russell,Riyan Parag,0,0,0,,False,1
+27,2024-05-15,2024,Chepauk,1,KKR,RR,2,2,Andre Russell,Jos Buttler,2,0,2,,False,1
+27,2024-05-15,2024,Chepauk,1,KKR,RR,2,3,Andre Russell,Sanju Samson,1,0,1,,False,1
+27,2024-05-15,2024,Chepauk,1,KKR,RR,2,4,Andre Russell,Sanju Samson,1,0,1,,False,1
+27,2024-05-15,2024,Chepauk,1,KKR,RR,2,5,Rinku Singh,Riyan Parag,0,0,0,,False,1
+27,2024-05-15,2024,Chepauk,1,KKR,RR,2,6,Rinku Singh,Sanju Samson,1,0,1,,False,1
+27,2024-05-15,2024,Chepauk,2,RR,KKR,1,1,Jos Buttler,Shreyas Iyer,0,1,1,,False,1
+27,2024-05-15,2024,Chepauk,2,RR,KKR,1,2,Jos Buttler,Sunil Narine,4,0,4,,False,1
+27,2024-05-15,2024,Chepauk,2,RR,KKR,1,3,Jos Buttler,Rinku Singh,0,0,0,,False,1
+27,2024-05-15,2024,Chepauk,2,RR,KKR,1,4,Sanju Samson,Sunil Narine,0,1,1,,False,1
+27,2024-05-15,2024,Chepauk,2,RR,KKR,1,5,Riyan Parag,Rinku Singh,0,0,0,caught,True,1
+27,2024-05-15,2024,Chepauk,2,RR,KKR,1,6,Riyan Parag,Rinku Singh,2,0,2,,False,1
+27,2024-05-15,2024,Chepauk,2,RR,KKR,2,1,Jos Buttler,Sunil Narine,4,1,5,,False,1
+27,2024-05-15,2024,Chepauk,2,RR,KKR,2,2,Yashasvi Jaiswal,Rinku Singh,1,0,1,,False,1
+27,2024-05-15,2024,Chepauk,2,RR,KKR,2,3,Jos Buttler,Rinku Singh,1,0,1,,False,1
+27,2024-05-15,2024,Chepauk,2,RR,KKR,2,4,Sanju Samson,Andre Russell,6,0,6,,False,1
+27,2024-05-15,2024,Chepauk,2,RR,KKR,2,5,Sanju Samson,Rinku Singh,1,0,1,,False,1
+27,2024-05-15,2024,Chepauk,2,RR,KKR,2,6,Riyan Parag,Shreyas Iyer,1,0,1,,False,1
+28,2024-05-17,2024,Chepauk,1,RCB,DC,1,1,Virat Kohli,Axar Patel,0,1,1,lbw,True,1
+28,2024-05-17,2024,Chepauk,1,RCB,DC,1,2,Virat Kohli,David Warner,1,0,1,,False,1
+28,2024-05-17,2024,Chepauk,1,RCB,DC,1,3,Virat Kohli,David Warner,1,1,2,,False,1
+28,2024-05-17,2024,Chepauk,1,RCB,DC,1,4,Faf du Plessis,Axar Patel,0,0,0,,False,1
+28,2024-05-17,2024,Chepauk,1,RCB,DC,1,5,Rajat Patidar,David Warner,0,0,0,bowled,True,1
+28,2024-05-17,2024,Chepauk,1,RCB,DC,1,6,Rajat Patidar,Axar Patel,6,0,6,,False,1
+28,2024-05-17,2024,Chepauk,1,RCB,DC,2,1,Faf du Plessis,Rishabh Pant,1,0,1,,False,1
+28,2024-05-17,2024,Chepauk,1,RCB,DC,2,2,Dinesh Karthik,Rishabh Pant,4,0,4,,False,1
+28,2024-05-17,2024,Chepauk,1,RCB,DC,2,3,Dinesh Karthik,Prithvi Shaw,4,0,4,,False,1
+28,2024-05-17,2024,Chepauk,1,RCB,DC,2,4,Dinesh Karthik,David Warner,0,0,0,,False,1
+28,2024-05-17,2024,Chepauk,1,RCB,DC,2,5,Faf du Plessis,Axar Patel,1,0,1,,False,1
+28,2024-05-17,2024,Chepauk,1,RCB,DC,2,6,Dinesh Karthik,Axar Patel,0,1,1,,False,1
+28,2024-05-17,2024,Chepauk,2,DC,RCB,1,1,Rishabh Pant,Faf du Plessis,0,0,0,,False,1
+28,2024-05-17,2024,Chepauk,2,DC,RCB,1,2,Prithvi Shaw,Faf du Plessis,1,0,1,,False,1
+28,2024-05-17,2024,Chepauk,2,DC,RCB,1,3,Axar Patel,Faf du Plessis,0,0,0,,False,1
+28,2024-05-17,2024,Chepauk,2,DC,RCB,1,4,David Warner,Faf du Plessis,1,0,1,run out,True,1
+28,2024-05-17,2024,Chepauk,2,DC,RCB,1,5,Prithvi Shaw,Faf du Plessis,4,0,4,caught,True,1
+28,2024-05-17,2024,Chepauk,2,DC,RCB,1,6,David Warner,Rajat Patidar,2,0,2,,False,1
+28,2024-05-17,2024,Chepauk,2,DC,RCB,2,1,Rishabh Pant,Rajat Patidar,6,0,6,,False,1
+28,2024-05-17,2024,Chepauk,2,DC,RCB,2,2,David Warner,Faf du Plessis,1,0,1,,False,1
+28,2024-05-17,2024,Chepauk,2,DC,RCB,2,3,Rishabh Pant,Faf du Plessis,0,0,0,,False,1
+28,2024-05-17,2024,Chepauk,2,DC,RCB,2,4,David Warner,Faf du Plessis,0,0,0,,False,1
+28,2024-05-17,2024,Chepauk,2,DC,RCB,2,5,Prithvi Shaw,Faf du Plessis,4,0,4,,False,1
+28,2024-05-17,2024,Chepauk,2,DC,RCB,2,6,Prithvi Shaw,Virat Kohli,0,1,1,,False,1
+29,2024-05-19,2024,Wankhede Stadium,1,MI,DC,1,1,Ishan Kishan,David Warner,0,0,0,,False,1
+29,2024-05-19,2024,Wankhede Stadium,1,MI,DC,1,2,Rohit Sharma,Rishabh Pant,0,1,1,,False,1
+29,2024-05-19,2024,Wankhede Stadium,1,MI,DC,1,3,Ishan Kishan,Rishabh Pant,4,0,4,,False,1
+29,2024-05-19,2024,Wankhede Stadium,1,MI,DC,1,4,Rohit Sharma,Axar Patel,4,0,4,,False,1
+29,2024-05-19,2024,Wankhede Stadium,1,MI,DC,1,5,Ishan Kishan,David Warner,4,0,4,,False,1
+29,2024-05-19,2024,Wankhede Stadium,1,MI,DC,1,6,Tilak Varma,David Warner,4,0,4,,False,1
+29,2024-05-19,2024,Wankhede Stadium,1,MI,DC,2,1,Rohit Sharma,Prithvi Shaw,0,0,0,,False,1
+29,2024-05-19,2024,Wankhede Stadium,1,MI,DC,2,2,Tilak Varma,Prithvi Shaw,4,0,4,,False,1
+29,2024-05-19,2024,Wankhede Stadium,1,MI,DC,2,3,Ishan Kishan,Rishabh Pant,4,0,4,,False,1
+29,2024-05-19,2024,Wankhede Stadium,1,MI,DC,2,4,Suryakumar Yadav,David Warner,0,0,0,,False,1
+29,2024-05-19,2024,Wankhede Stadium,1,MI,DC,2,5,Tilak Varma,Rishabh Pant,0,0,0,,False,1
+29,2024-05-19,2024,Wankhede Stadium,1,MI,DC,2,6,Ishan Kishan,Prithvi Shaw,1,0,1,,False,1
+29,2024-05-19,2024,Wankhede Stadium,2,DC,MI,1,1,Axar Patel,Tilak Varma,1,0,1,,False,1
+29,2024-05-19,2024,Wankhede Stadium,2,DC,MI,1,2,Rishabh Pant,Rohit Sharma,4,0,4,,False,1
+29,2024-05-19,2024,Wankhede Stadium,2,DC,MI,1,3,Axar Patel,Tilak Varma,4,0,4,,False,1
+29,2024-05-19,2024,Wankhede Stadium,2,DC,MI,1,4,Prithvi Shaw,Tilak Varma,0,0,0,,False,1
+29,2024-05-19,2024,Wankhede Stadium,2,DC,MI,1,5,Axar Patel,Suryakumar Yadav,2,0,2,,False,1
+29,2024-05-19,2024,Wankhede Stadium,2,DC,MI,1,6,David Warner,Rohit Sharma,3,0,3,,False,1
+29,2024-05-19,2024,Wankhede Stadium,2,DC,MI,2,1,David Warner,Tilak Varma,0,0,0,,False,1
+29,2024-05-19,2024,Wankhede Stadium,2,DC,MI,2,2,David Warner,Ishan Kishan,0,2,2,,False,1
+29,2024-05-19,2024,Wankhede Stadium,2,DC,MI,2,3,Prithvi Shaw,Ishan Kishan,4,0,4,,False,1
+29,2024-05-19,2024,Wankhede Stadium,2,DC,MI,2,4,David Warner,Suryakumar Yadav,1,2,3,,False,1
+29,2024-05-19,2024,Wankhede Stadium,2,DC,MI,2,5,Rishabh Pant,Suryakumar Yadav,1,0,1,,False,1
+29,2024-05-19,2024,Wankhede Stadium,2,DC,MI,2,6,Axar Patel,Rohit Sharma,1,0,1,,False,1
+30,2024-05-21,2024,Chepauk,1,DC,MI,1,1,Prithvi Shaw,Ishan Kishan,2,0,2,,False,1
+30,2024-05-21,2024,Chepauk,1,DC,MI,1,2,Prithvi Shaw,Rohit Sharma,6,0,6,,False,1
+30,2024-05-21,2024,Chepauk,1,DC,MI,1,3,Rishabh Pant,Rohit Sharma,4,0,4,,False,1
+30,2024-05-21,2024,Chepauk,1,DC,MI,1,4,Prithvi Shaw,Tilak Varma,4,1,5,,False,1
+30,2024-05-21,2024,Chepauk,1,DC,MI,1,5,Prithvi Shaw,Rohit Sharma,1,0,1,,False,1
+30,2024-05-21,2024,Chepauk,1,DC,MI,1,6,Axar Patel,Suryakumar Yadav,6,0,6,,False,1
+30,2024-05-21,2024,Chepauk,1,DC,MI,2,1,Prithvi Shaw,Suryakumar Yadav,0,1,1,,False,1
+30,2024-05-21,2024,Chepauk,1,DC,MI,2,2,David Warner,Ishan Kishan,4,0,4,,False,1
+30,2024-05-21,2024,Chepauk,1,DC,MI,2,3,Prithvi Shaw,Rohit Sharma,4,0,4,,False,1
+30,2024-05-21,2024,Chepauk,1,DC,MI,2,4,Axar Patel,Ishan Kishan,4,0,4,,False,1
+30,2024-05-21,2024,Chepauk,1,DC,MI,2,5,Rishabh Pant,Ishan Kishan,1,0,1,,False,1
+30,2024-05-21,2024,Chepauk,1,DC,MI,2,6,Rishabh Pant,Suryakumar Yadav,4,0,4,,False,1
+30,2024-05-21,2024,Chepauk,2,MI,DC,1,1,Rohit Sharma,Axar Patel,1,0,1,,False,1
+30,2024-05-21,2024,Chepauk,2,MI,DC,1,2,Suryakumar Yadav,Axar Patel,6,0,6,,False,1
+30,2024-05-21,2024,Chepauk,2,MI,DC,1,3,Ishan Kishan,Prithvi Shaw,1,1,2,,False,1
+30,2024-05-21,2024,Chepauk,2,MI,DC,1,4,Ishan Kishan,Prithvi Shaw,1,0,1,,False,1
+30,2024-05-21,2024,Chepauk,2,MI,DC,1,5,Tilak Varma,Prithvi Shaw,4,0,4,,False,1
+30,2024-05-21,2024,Chepauk,2,MI,DC,1,6,Suryakumar Yadav,Axar Patel,2,0,2,,False,1
+30,2024-05-21,2024,Chepauk,2,MI,DC,2,1,Tilak Varma,Rishabh Pant,4,0,4,,False,1
+30,2024-05-21,2024,Chepauk,2,MI,DC,2,2,Ishan Kishan,Rishabh Pant,0,0,0,,False,1
+30,2024-05-21,2024,Chepauk,2,MI,DC,2,3,Ishan Kishan,Axar Patel,0,0,0,,False,1
+30,2024-05-21,2024,Chepauk,2,MI,DC,2,4,Rohit Sharma,Rishabh Pant,2,0,2,run out,True,1
+30,2024-05-21,2024,Chepauk,2,MI,DC,2,5,Rohit Sharma,Axar Patel,4,0,4,,False,1
+30,2024-05-21,2024,Chepauk,2,MI,DC,2,6,Rohit Sharma,Prithvi Shaw,0,0,0,,False,1
+1,2024-03-24,2024,Eden Gardens,1,RR,MI,2,5,Riyan Parag,Suryakumar Yadav,1,4,5,,False,1
+5,2024-04-01,2024,Eden Gardens,1,KKR,MI,1,5,Sunil Narine,Tilak Varma,2,0,2,,False,1
