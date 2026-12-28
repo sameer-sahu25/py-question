@@ -1,0 +1,2 @@
+Python is fun and powerful.
+It works with files easily.
