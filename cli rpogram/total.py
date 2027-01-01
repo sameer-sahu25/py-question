@@ -1,20 +1,32 @@
+#Write total.py that:
+#Keeps asking for a number
+#Stops when the user types done.
+#stores the numbers in a list.
+#Prints the count, total and average
+
 numbers = []
-
 while True:
-    text = input("Number (or 'done'): ").strip()
+    text = input("Item (or 'done'): ").strip()
 
-    if text == "done": 
+    if text.lower() == "done":
         break
 
     if text == "":
-        print("Please type something.")
+        print("type something")
         continue
 
-    numbers.append(float(text))
+    try:
+        numbers.append(float(text))
+    except ValueError:
+        print("Please enter a number")
 
+count = len(numbers)
 total = sum(numbers)
-print("Total:", total)
+average = total / count if count > 0 else 0
 
-if len(numbers) > 0:
-    average = total / len(numbers)
-    print("Average:", average)
+print("Count:", count)
+print("Total:", total)
+print("Average:", average)
+
+
+
